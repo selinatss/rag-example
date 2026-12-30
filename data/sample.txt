@@ -1,0 +1,9 @@
+RAG, Retrieval-Augmented Generation kelimelerinin kısaltmasıdır ve Türkçede erişimle güçlendirilmiş üretim olarak adlandırılır. Bir dil modelinin cevap üretmeden önce dış bir bilgi kaynağından ilgili metinleri getirmesi yöntemidir.
+
+RAG sisteminin temel adımları şunlardır. Birinci adımda belgeler küçük parçalara bölünür. İkinci adımda her parça bir embedding modeli ile sayısal bir vektöre dönüştürülür ve vektör veritabanına kaydedilir. Üçüncü adımda kullanıcının sorusu aynı modelle vektöre çevrilir ve anlamca en yakın parçalar aranır. Son adımda bulunan parçalar soruyla birlikte dil modeline verilir ve model cevabını bu bağlama dayanarak üretir.
+
+RAG'in en önemli avantajlarından biri, modelin yeniden eğitilmeden güncel bilgiye erişebilmesidir. Belgeler değiştiğinde yalnızca indeks güncellenir. Ayrıca cevapların hangi kaynaktan geldiği gösterilebildiği için güvenilirlik artar ve modelin uydurma cevap verme riski azalır.
+
+Chunk boyutu, RAG performansını doğrudan etkileyen ayarlardan biridir. Çok küçük parçalar bağlamı kaybettirir, çok büyük parçalar ise alakasız bilgileri de getirir. Parçalar arasında biraz örtüşme bırakmak, cümlelerin bölünerek anlamın kaybolmasını önlemeye yardımcı olur.
+
+Vektör veritabanları, embedding'lerin hızlı bir şekilde benzerlik araması yapılmasını sağlar. Chroma, FAISS, Qdrant ve Pinecone bu amaçla yaygın olarak kullanılan araçlardır. Küçük projeler için Chroma genellikle en kolay başlangıç seçeneğidir.
